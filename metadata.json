@@ -1,0 +1,6 @@
+{
+  "name": "Ghotona",
+  "description": "Retro-futuristic South Asian culture magazine blending Instagram-style stories and carousels with full-screen TikTok vertical snap scrolling, plus Dhaka's Side Quest event directory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
